@@ -26,10 +26,11 @@ git push -u origin main
 #KODIPROP:inputstream.adaptive.license_key=https://sports.inisemar.my.id/ck.php?id=indosiar
 https://vidsemar.pages.dev/terraluna3/205.mpd
 
-#EXTINF:-1 tvg-logo="ttps://i.imgur.com/brh5EU7.jpeg" group-title="CHANNEL | INDONESIA",1️⃣SCTV 
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
+#EXTINF:-1 tvg-logo="ttps://i.imgur.com/brh5EU7.jpeg" group-title="CHANNEL | INDONESIA",0️⃣SCTV 
+#EXTVLCOPT:http-user-agent=VidioPlayer/7.27.12
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://vidsemar.pages.dev/terraluna3/204.mpd
 
 
 
